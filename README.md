@@ -1,0 +1,1 @@
+An AI-powered Formula 1 Fantasy Prediction Engine using FastF1 telemetry and historical datasets. Built a hybrid ML system combining LightGBM, LSTM, and Monte Carlo simulations to predict race outcomes, optimize fantasy team selection, and simulate race strategies under varying conditions.
